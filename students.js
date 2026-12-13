@@ -203,5 +203,25 @@ const students = {
     image: "alketbi.png",
     cefr: "B2",
     issueDate: "2026-11-30"
+  },
+
+  "26EG002485SHAS001A": {
+    candidate: "002485",
+    candidateId: "A27441659",
+    name: "SALAMA HUSSEIN ALI SHALIL",
+    dob: "1979-01-22",
+    sex: "M",
+    examDate: "2026-12-12",
+    overall: "6.5",
+    listening: "6.5",
+    reading: "6.5",
+    writing: "6.0",
+    speaking: "6.5",
+    trfNumber: "26EG002485SHAS001A",
+    centre: "EG001",
+    centreName: "British Council",
+    image: "shalil.png",
+    cefr: "B2",
+    issueDate: "2026-12-14"
   }
 };
